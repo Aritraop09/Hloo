@@ -1,0 +1,15 @@
+╔════════════════════════════════════════════╗
+║          ANOGS HOOK SCAN REPORT          ║
+╚════════════════════════════════════════════╝
+
+Scan Date: 2025-09-16 11:25:48
+Original: anogs.so
+Dump: libanogs.so
+Scan Range: 0x0 to 0x54A4FF
+
+╔════════════════════════════════════════════╗
+║               DETECTED HOOKS               ║
+╚════════════════════════════════════════════╝
+
+
+No hooks or patches detected in the scanned range
